@@ -115,9 +115,7 @@ function InvitationContent() {
           backgroundPosition: '0 0, 20px 20px'
         }} />
       </div>
-
       <PastelConfetti />
-
       <AnimatePresence mode="wait">
         {!isOpen ? (
           <motion.div
